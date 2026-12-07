@@ -1,5 +1,5 @@
 // Import modules
-import { Models } from "./models"; 
+import { Models } from "./models.js"; 
 
 // main caimex class
 export class Caimex {
