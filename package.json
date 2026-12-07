@@ -1,0 +1,25 @@
+{
+  "name": "caimex",
+  "version": "0.1.0",
+  "description": "Official SDK for CAIMEX APIs",
+  "keywords": [
+    "CAIMEX",
+    "caimex",
+    "econet",
+    "ai",
+    "chatbots",
+    "africa",
+    "zimbabwe",
+    "EcoAI",
+    "Cassava",
+    "AI",
+    "liquid"
+  ],
+  "license": "MIT",
+  "author": "Prince Sibanda",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
