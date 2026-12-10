@@ -25,7 +25,7 @@ const ai = new Caimex("YOUR_CAIMEX_API_KEY")
 ```js
 const res = ai.models.generateContent({
     model: "gemini-2.5-flash",
-    messages: [{ role: "user", contents: "Hello!" }] // messages: "Hello!"
+    messages: [{ role: "user", content: "Hello!" }] // messages: "Hello!"
 })
 
 console.log(res)
