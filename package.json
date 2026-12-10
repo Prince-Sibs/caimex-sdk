@@ -21,5 +21,6 @@
   "main": "src/index.js",
   "scripts": {
     "test": "node test.js"
-  }
+  },
+"repository": "https://https://github.com/Prince-Sibs/caimex-sdk"
 }
