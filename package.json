@@ -19,6 +19,6 @@
   "author": "Prince Sibanda",
   "type": "module",
   "main": "src/index.js",
-  "scripts": {},
+  "scripts": {"test": "echo \"No tests yet && exit 0"},
 "repository": "https://https://github.com/Prince-Sibs/caimex-sdk"
 }
