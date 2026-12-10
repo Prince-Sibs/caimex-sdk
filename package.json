@@ -15,6 +15,10 @@
     "AI",
     "liquid"
   ],
+  "files": [
+    "src",
+    "README.md"
+  ],
   "license": "MIT",
   "author": "Prince Sibanda",
   "type": "module",
