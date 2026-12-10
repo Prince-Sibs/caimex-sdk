@@ -6,7 +6,7 @@ export class Caimex {
     constructor(apiKey) {
         if (!apiKey) throw new Error("apiKey is required"); // make sure key is provided
         this.apiKey = apiKey;
-        this.baseURL = "https://api.caimex.cassava.ai/v1"; // url for AI API
+        this.baseURL = "https://api.caimex.ai/v1"; // url for AI API
         this.models = new Models(this)
     }
 
