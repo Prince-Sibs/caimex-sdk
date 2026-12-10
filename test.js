@@ -7,7 +7,7 @@ import { Caimex } from "./src/client.js";
 
 
 // initialize the SDK
-const ai = new Caimex("my-caimex-api-key");
+const ai = new Caimex("sk-or-1609063b0b8962bd765d9419f5a62f632dda066563bcf03b");
 
 // verify client loads
 console.log(ai.baseURL)
@@ -16,7 +16,7 @@ console.log(typeof ai.models.generateContent)
 
 // generate response
 const res = await ai.models.generateContent({
-    model: "gemini-2.5-flash",
+    model: "deepseek-v4-flash",
     messages: "hello!" // messages: [{role: "user", contents: "Hello!"}]
 });
 
