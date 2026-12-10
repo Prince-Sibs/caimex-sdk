@@ -1,4 +1,4 @@
-# caimex - JS SDK for CAIMEX
+# caimex-ai - JS SDK for CAIMEX
 
 - This is an official SDK for CAIMEX, a platform with 100+ AI models in one place
 
@@ -7,7 +7,7 @@
 ## Installation
 
 ```bash
-npm install caimex
+npm install caimex-ai
 ```
 
 ## Quick Start
@@ -15,7 +15,7 @@ npm install caimex
 - Get your API ket from [caimex.ai](caimex.ai) / Econet AI / Cassava. For more details, see CAIMEX docs
 
 ```js
-import { Caimex } from 'caimex'
+import { Caimex } from 'caimex-ai'
 
 const ai = new Caimex("YOUR_CAIMEX_API_KEY")
 ```
