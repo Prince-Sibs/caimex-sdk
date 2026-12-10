@@ -1,5 +1,5 @@
 {
-  "name": "caimex",
+  "name": "caimex-ai",
   "version": "0.1.1",
   "description": "Official SDK for CAIMEX APIs",
   "keywords": [
@@ -23,6 +23,18 @@
   "author": "Prince Sibanda",
   "type": "module",
   "main": "src/index.js",
-  "scripts": {"test": "echo \"No tests yet\" && exit 0"},
-"repository": "https://https://github.com/Prince-Sibs/caimex-sdk"
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Prince-Sibs/caimex-sdk.git"
+  },
+  "homepage": "https://github.com/Prince-Sibs/caimex-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/Prince-Sibs/caimex-sdk/issues"
+  }
 }
